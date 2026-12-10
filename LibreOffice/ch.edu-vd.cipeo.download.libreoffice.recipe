@@ -13,7 +13,7 @@
 		<key>LANGUAGE_CODE</key>
 		<string>fr</string>
 		<key>RELEASE</key>
-		<string>Previous</string>
+		<string>Latest</string>
 		<key>INSTALL_DIR</key>
 		<string>Applications</string>
 		<key>ARCH_DIR</key>
